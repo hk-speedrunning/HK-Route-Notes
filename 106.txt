@@ -1,510 +1,509 @@
-# 106 route
-(notes from @mrsir71 on Discord)
+[Fury of the Fallen]
+Grab Geo Rock (12-15)
 
-## [Fury]
-KP like normal
-exit door for at least 0.57s
-get 10-15 geo from rock
-
-## [Vengeful Spirit]
+[Vengeful Spirit]
 S&Q
-bottom of well geo
-have at least 50 geo leaving aspid arena
-buy xroads stag
-+Fury of the Fallen
-fight FK
-grab as much geo as you can, aim for 195+
+Geo Rock (+22)
+Double Spike
+Open Stag Station
+Bench +Fury
+Open breakable roof
+Fury to kill FK
+Grab City Crest and Geo Chest
 
-## [Greenpath]
-want 220+ leaving mound
-grab soul catcher
-+Soul Catcher [OC]
+[Greenpath]
+Grab Soul Catcher
 
-## [Mothwing Cloak]
-no VK
-no Moss Knights
-grab Moss Knight+grub 1 to the right
-fight Hornet
+[Mothwing Cloak]
+FB Skips
+Double hit on Moss Knight?
+Activate Fury before Hornet
+Kill Moss Knight and get Grub 1
+Fight Silksong
 
-## [Mantis Claw]
+[Mantis Claw]
 S&Q
-grab shroom notch
-mantis claw with early control
+Bench at Fragile Guy
+Free Grub 2 above bouncy shrooms
+Explosion Pogo
+Mantis Pogo with early control
 
-## [Lemm]
-grub 2 at top of shrooms
-elevator wcs for rafter’s seal
+[Bretta]
+Exit right side
+Go down for dashmaster
+Free Bretta
 
-## [Spell Twister]
-enter sanctum, grab spell twister
+[City Gate]
+S&Q
+Equip Dashmaster to overcharm
+Go down for charm notch, activate Fury before picking it up
+Soul from little guys
+3N, FB, 2N on right
+2N, UpslashDamageTank, 2N, FB, 1N, FB, 1N, FB
+Go to the city
 
-## [Desolate Dive]
-get fury active
-fight (early control?)
+[Enter Soul Sanctum]
+WCS for relic
+Sell at Lemm immediately
+Climb and bring elevator up
+Don't grab grub yet, leave 2nd elevator down
 
-## [City Storerooms Stag]
-get geo chest and relic
-fake dive pls for grub 3
-bench at corny
--Fury +Twister
-grab simple key
+[Enter Soul Master]
+Bring Elevator Up
+Open shortcut
+Go up for Spell Twister
 
-## [Crystal Heart]
+[Desolate Dive]
+Use Spikes and Contact for Fury
+Heal before getting spell
+
+[Storerooms Stag]
+Go up for Geo
+Grab Relic
+Fake Dive Prayge Grub 3
+Exit through wall, send elevator down
+Buy Bench, -Fury +Spell Twister
+Grab Simple Key on the way up
+
+[Crystal Heart]
 Stag 1 Up
-grub 4 and 5
-pogaxe and grub 6
-get glimback relic
-get shopkeeper’s key
-open levers
+Grab grub 4 behind wall
+Open ceiling
+Get grub 5 behind big man
+Pogaxe, Spikes Grub 6
+Grab relic behind spiky back
+Shopkeeper Key on the way up
+Open 2 levers before CDash room
 
-## [Descending Dark]
-Grubs 7, 8, and 9 (not crushers grub)
+[Descending Dark]
+Get grub 7 before exiting
+Go down, down for another grub 8
+Go right through dark room to DDark
+Get grub 9 before Ddark
+Get DDark
 
-## [RG Stag]
-fall from crystal mound to rg
-get dnail, open stag and leave
+[Resting Grounds Stag]
+Get DNail
+White Screen CDash
 
-## [Elegant Key]
-Grub 10 and Soul Eater
-skip relic behind mummy
-open lever below Xero
-buy Shaman Stone and notch
-rescue Sly
-go up and left to Grub 11
-Stag 1 Up
-buy Elegant Key
+[Elegant Key]
+No Bench, Dive into crypt
+Get Soul Eater
+Get all dive geo
+Open Lever before Blue Lake
+Buy Shaman Stone + Charm Notch
+Save Sly
+Climb and get spiky grub 10
+FC Stag 1U
+Buy Elegant Key from Sly
 
-## [Tyrant Entry]
+[Tyrant Dream Entry]
 S&Q
--Catcher +Shaman Stone
-get Shade Soul
+-Dashmaster +Shaman Stone
+Bring Elevator Up
+Folly Skip
+Climb to Tyrant
 
-## [Soul Tyrant]
-fight, collect essence
-get grub 3 if you didn’t earlier
+[Soul Tyrant]
+Kill this PoS
 
-## [Flukenest]
+[Flukemarm]
 S&Q
-arena outside sanctum
-grub 12
-sell at Lemm
-bench in waterways
-go fight
+Bring Elevator up and grab grub 11
+Sell 2 relics
+Enter RW
+Bench
+DDark trick
 
-## [Dung Defender Idol]
+[Dung Defender]
 S&Q
+Grub 12 behind breakable wall
+Mask Shard and S&Q
 -Twister +Flukenest
-head up to get Grub 13 and mask shard
+Quick Kill
+
+[Basin Bench]
+Spike Tunnel Skip
+Acid Skips
+Get Grub 13 and damage warp back
+Maybe damage tank early control
+Bench at Basin Bench
+
+[Broken Vessel]
+Just the fight
+
+[Monarch Wings]
+Re-enter room immediately
+Fight of course
+
+[FC Dream Entry]
 S&Q
-go right to fight DD
-grab relic
-
-## [Basin Bench]
-spike tunnel skip
-acid skips
-get Grub 14 and Isma’s
-head through rava room
-
-## [Broken Vessel]
-make your way past mawleks
-fight bv
-
-## [Monarch Wings]
-immediately fight LK
-
-## [FC Dream Entry]
+Cdash left first for Grub 14
 S&Q
--Flukenest +Twister
-go left for Grub 15
+-Flukenest +Spell Twister
+Fireball Bell probably
+Stag 2D
+Bench in FC Stag
+Get Glowing Womb
+
+[Failed Champion]
+Fight FC
+Fall out of dream as you fireball
+
+[Cyclone Slash]
+Collect Essence and S&Q
+Stag 2D
+Collect from Seer until you get DGate
+Stag 2D
+Bench in Dirtmouth
+-All +Flukenest +DWielder +Dashmaster
+Get full soul
+
+[Nightmare Lantern]
+Kill Gorb and use vengefly to get to ledge
+Floating right with cyclone
+Get Essence as you cdash out
+DGate set before entering dark room
+Grab LBH and DGate out
+Early Control Trick
+
+[Shape of Unn]
+Grab King's Idol
+Save Grub 15
+Baldur Shell grab
+Set DGate before entering Hornet1 arena
+
+[Grimm+VF]
 S&Q
-go right to Hidden Station
-Stag 2 Down
-BENCH IN XROADS STAG
-get Glowing Womb
+-All (except Dashmaster) (LATER)
+Go into Grimm tent for charm
+S&Q +Grimmchild +Shaman Stone (OC)
+Stag 2D
+Grimm flame before going left
+S&Q once soul bubble appears
 
-## [Failed Champion]
-fight
+[Enraged Guardian]
+CDash from top left to top right
+Go down for Grub 16
+Kill Grimm Flame
+Kill CG1
+Kill CG2
 
-## [Cyclone Slash]
-S&Q
--Twister +Flukenest
-Stag 2 Down
-grab Dgate
-Stag 2 Down
-BENCH IN DIRTMOUTH
-go through KP to cliffs
-pick up cyclone
+[Crown Pale Ore]
+Open Lever before going up
+CDash across dream tree room
+Save Grub 17
+Pogo on crystal hunter to top right
+Go all the way up for Pale Ore
 
-## [Nightmare Lantern]
-fight Gorb
-go to stag nest for vf before essence
-get Gorb essence
-set dgate outside dark Joni’s
-do dark Joni’s
-dgate back out
-activate lantern with cyclone
+[Deep Focus]
+Go down and then left for grub 18 through floor
+Lazer cycle for Deep Focus
 
-## [Shape of Unn]
-go down and get the King’s Idol
-get grub 16 and baldur shell
-collect baldur geo
-set dgate before Hornet room
-fluke moss knight by lake for geo
-
-## [CG2]
-S&Q
-talk to Grimm
-S&Q
--Flukenest +Grimmchild
-Go to CPeaks
-Grub 17 (mimic, collect soul)
-fight Grimmkin
-NO DGATE
-go up to CG1/2, win
-
-## [Crown Pale Ore]
-HIT LEVER
-Get Grub 18
-Go up to Crown and get soul on way
-collect pale ore
-
-## [Deep Focus]
-CDash Left, Cyclone, CDash Right
-Get Crushers Grub 19
-Head left to Deep Focus
-
-## [Storerooms VF]
-S&Q
-Stag 2 Down
-fight Grimmkin
-Elevator up for VF
-
-## [GP Corny Grub]
+[Grub 20]
 DGate Out
-Head down
-DON'T GO LEFT TO GREAT SLASH
-Place dream gate
-Grab Thorns and fight Grimmkin
-Grubs 20 & 21 (cornifer)
+Set DGate before going right away from Great Slash
+Go up for Thorns
+Kill Grimm Flame
+Grub 19 at bottom right
+Grub 20
 
-## [KP Grimmkin]
+[Great Slash]
 S&Q
-Buy Lantern and Mask Shard
-Talk to Grimm
-Go to KP for Grimmkin
-
-## [Great Slash]
-DGate Out
+-Grimmchild +DWielder +Grimmchild
+Go into Grimm tent
+King's Pass Grimm Flame kill
+DGate out
 Go left for Great Slash
 
-## [City Arena VF]
+[DGate]
 S&Q
-set dgate by dirtmouth bench
-Stag 2 Up
-cyclone RG soul totem
-fight Xero
-fight grimmkin
-go down the elevator and up into arena
+Set DGate under bench
+Stag 2U
+Kill Xero
+Kill Grimm Flame under
+Go up for VF
 
-## [King’s Brand]
-kill bottom row for geo (need 300)
-SKIP KINGS STAG
-fight KE Grimmkin
-camp bench -grimmchild +Fluke
-go over and fight H2
-
-## [Shade Cloak]
-Dgate out
-stag 1U
-go get shade cloak
-
-## [Mawlek Mask]
-S&Q for early control
-Dnail for early control
-grab Arcane Egg
-Dgate out
-bench
--Shaman
-+Dwielder +Twister
-Grubfather 1
-Grub 22 and BMawlek
-
-## [Sly VF]
-head down to Aspid Arena
-Dnail infected Jennifer twice
-go to Fungal and bench in Leg Eater
--Dwielder -Twister
-+Grimmchild +Shaman
-Dgate out and buy VF from Sly
-
-## [TMG]
-fight TMG with balloon skip
-
-## [Elder Hu]
-S&Q
--Grimmchild +DWielder
-go down to fight Hu
-
-## [Mantis Lords]
-head left and set Core Dgate
-go down to fight
-
-## [Bretta]
-go get ML rewards
-exit up, leave mantis village to right
-dashmaster then free Bretta
-
-## [Core Mask Shard]
-S&Q
--Flukes
-+Defenders crest
--DWielder
-+Grimmchild
-buy all fragile charms
-Dgate out to Core
-fight Grimmkin
-grab mask shard
-
-## [Uumuu]
-S&Q
--Defenders crest
--Grimmchild
-+DWielder
-+Flukes
-head left through bouncy room
-ignore grubs
-set dgate outside archives
-go fight Uumuu
-
-## [No Eyes]
-go absorb Monomon but quit out
-Dgate out and get Queen’s Station MS
-S&Q+Dgate go up and set dgate outside NE
-fight
-
-## [Howling Wraiths]
-grab mask shard and Dgate out
-go left for Grub 23 and VF
-Dgate back then go down and left
-no dgate outside of Wraiths
-
-## [Love Key]
-petra arena then thorn warp
-go right and set dgate next to essence tree
-pick up love key
-
-## [Mimic Grub]
-grab Grub 24 and Spore Shroom
-don’t damage boost through thorns here
-then fall down DN hole
-get Grub 25 (mimic grub)
-
-## [Hyp9r Grub]
-Dgate out
-get essence tree
-set dgate below QG arena instead of bench
-destroy arena
-grab Grub 26 above arena
-
-## [Marmu]
-head up but NO DGATE
-OPEN LEVER to the right
-go past frogs, no grub
-fight
-
-## [Herrah]
-Dgate out
-head down and set dgate before going left
-ignore Brumm for now
-KILL DEVOUT before Herrah
-
-## [Weaversong]
-get Grub 27
-bench on the way out of Den
--Shaman +Grimmchild +Twister
-head out and get Brumm
-Dgate away
-Dnail Devout
-get Grub 28
-kill devout and go inside
-
-## [Galien]
-head down then right, dnail and kill devout
-(need about 950 geo)
-fight
-
-## [Tram Pass]
-set dgate at start of broken tram
-grab tram pass and dnail through wall after
-
-## [Nosk]
-Dgate out
-go right
-cyclone husks and get grub 29 (spikes)
-then go to hot springs bench
--Grimmchild
-+Shaman [OC]
-get grub 30 by nosk
-go fight
-
-## [Sharp Shadow]
-grab pale ore and S&Q out
--Flukenest/Twister
-+Grimmchild
-go right and down, catch cycle
-
-## [Garpede VF]
-can S&Q first for hp
-go up and do goams
-
-## [Hive Entry]
-S&Q
-go right to Tram, tram right once
-bench
-go down left for Pale Ore and grub 31
-S&Q
-tram right once again
-
-## [Hiveblood]
-fight grimmkin
-grab grub 32
-bigby for mask shard (health refresh)
-go get Hiveblood
-
-## [Markoth]
-S&Q
+[Charm + Kings Brand]
+Go over to KE
+Kill annoying Grimm flame
+KE Camp Bench
 -Grimmchild +Flukenest
-go grab Grubs 33 and 34
-place dgate at KE acid skip platform
-go down for Grub 35
-go fight Markoth
+Fight Silksong2
 
-## [Quick Slash]
-get 2/3 soul at least from hoppers
-go get Dash Slash
-bench most likely
-ddarks and then go right for Grub 36
-then go left for QS
+[Shade Cloak]
+Early control DGate out
+Up > DNail
+Stag 1U
+WCS Shenanigans
 
-## [Collector]
+[Bretta + BMawlek]
+S&Q
+Early control
+Get Egg
 Dgate out
-go up then left to Collector
-but place Dgate outside of love key door
-fight collector
+Bretta Mask Shard
+Visit Grub Man
+Go right to Grub 21
+Invis Mawlek Kill
 
-## [Spire Grub]
-get Grubs 37, 38, 39 and Dgate down
-Dash Slash Grub 40
-Grub 41 behind Shield Husk
-place dgate at bottom of Spire
-climb spire, go right for Grub 42
+[Sly Fragment]
+Get full soul, bench at leg eater
+-All but Fluke, +Grimm +Shaman Stone
+DGate Out
+Buy Lantern, buy Mask Shard, VF
 
-## [Watcher Knight]
-ignore Chandelier
-fight
+[TMG]
+3 flukes then 1-2 hits
+Upslash as balloon spawns
+2 flukes in each phase
 
-## [Nail 3]
-grab geo and relic
-get Lurien
-Dgate back down
-TALK TO LEMM
-(need about 1065 before selling here)
-then go sell at Lemm
-Buy nail 3
+[Elder Hu]
+S&Q
+-All but Fluke, +Twister, DW, Shaman
+Dnail bomb shooter
+Fluke, Damage Tank, Fluke
 
-## [White Defender]
-Dgate back
-go down to fight
+[Mantis Lords]
+Dream Gate, you know where
+Open Mantis Village
 
-## [Grey Mourner]
-climb up and go to King’s Station
-buy stag and set Dgate, then bench
--Shaman +Dashmaster +Shaman [OC]
-Stag 1 Down
-talk to Seer AND ASCEND
-grab Dreamshield
-go grab the flower
+[Fungal Core MS]
+Geo Chest, MoP
+S&Q
+-Fluke -Twister +Stinky +Grimm
+Buy Fragile Charms
+Dgate Out
+Gather soul on way to Grimmkin
+Get Mask Shard
 
-## [Goam Mask Shard]
-(need 1980 before salubra)
-stop in Salubra
-buy charms and 1 notch
-goam mask shard
+[Uumuu]
+S&Q
+-Stinky -Grimm +Fluke (DM later maybe)
+Go left, collect dream tree on the way up
+Go left and get charm notch
+DGate set outside of Archives
 
-## [Flower Quest]
-get grubs 43 acid and 44 archives
-go across QGA
-go through QG to turn it in, no dgate
+[No Eyes]
+DGate out
+Go down to Queen's Station Mask Shard
+S&Q once mask appears
+Dgate out again
+Set Dgate before going right to No Eyes
+Kill
+Grab Mask Shard
 
-## [Traitor Lord]
-go back up to grub 45 NO DGATE
-fight TL
+[Howling Wraiths]
+S&Q
+DGate out
+Go left and free Grub 22
+Get VF, quit when bubble appears
+DGate out
+Down and left to QG
+Go up for Wraiths
 
-## [Grubberfly’s Elegy]
-get grub 46 outside White Lady
-get White Fragment
-S&Q out to get quest reward
-Dgate out
-Bench in KS
-Stag 3 Down
-get NMG, bretta mask shard
-& go to Grubfather
+[Love Key]
+QG Mantis Arena
+Damage warp
+Set Dgate before going right to Love Key
+Dnail flying guy
 
-## [Little Fool]
-S&Q to bench in KS
--Dashmaster -Dwielder -Fluke
-+twister +NMG +Soul Eater
-head down then through Love Tower
-hit hoppers for soul
+[DN Mimic]
+Down and right
+Grub 23 above Spore Shroom
+Grab Spore Shroom
 
-## [Colo 1]
-fight
+[QG Arena Grub]
+S&Q
+DGate Out
+Go left to Any% room
+Set DGate right before left transition
+But go up to other QG Arena
+GRAB GRUB 24 BEFORE GOING UP
+SHOUTOUTS HY9ER
 
-## [Colo 2]
-fight
+[Marmu]
+Go up to open shortcut
+Frog Hell
 
-## [Colo 3]
-fight
+[Herrah]
+DGate out
+Go down, Set DGate before heading left
+Go to Beast's Den
+Shortcut into left side
 
-## [WP Entry]
-Dgate out
-RING BELL
-bench in King’s Station
-sell at Lemm
-go left to Nail 4
-S&Q back to King’s Station
+[Weaversong]
+Save asshole Grub 25
+-Shaman Stone +Twister +Grimmchild (Maybe Dashmaster Later)
+SAVE BRUMM
+DGate out
+DNail devout and save Grub 26 through floor
+Kill devout outside Weavers
+Grab Weaversong
+
+[Tram Pass]
+Set DGate before going up
+4 flukes on Galien
+
+[Nosk]
+DGate out
+Save Grub 27 through floor
+Bench at spooky hot spring
+-Grimm -DW +Shaman
+
+[DN VF]
+S&Q
+-Fluke
+Go down for Sharp Shadow
+Go back up for VF
+
+[Enter Hive]
+S&Q
++Grimm
+Open Tram, Bench and move it right
+CDash left and get Grub 28
+Get Pale Ore
+S&Q and move Tram right again
+Enter Hive
+
+[Hiveblood]
+Kill Grimmkin
+Free grub 29
+Get VF behind breakable wall
+Get Hiveblood
+
+[Markoth]
+S&Q
+-Grimmchild -Twister +Fluke +DWielder
+Go up for Grub 30
+Through the floor for Grub 31
+DGate on tiny platform
+Bottom right for Grub 32
+Kill Markoth
+
+[Quick Slash]
+Get Dash Slash
+Bench outside
+Go right at the bottom for Grub 33
+
+[Collector]
+S&Q +Twister
+DGate out
+Get soul, place DGate outside of collector door
+Get full soul off of freed fly
+Kill
+
+[Spire Grub]
+Free Grubs 34,35,36 and DGate out
+Grub 37 with Dash Slash
+Grub 38 in house behind shield guy
+Set DGate at bottom of Spire
+Lever Skip with Dash Slash
+Go right for Spire Grub 39
+
+[Watcher Knight]
+2 Flukes per WK
+Get Geo chest and relic
+
+[Coiled Nail]
+Get Lurien and DGate out
+Talk to Lemm
+Sell all to Lemm
+Upgrade to Nail 3
+
+[White Defender]
+Head down to WD
+Kill and DGate out
+
+[Begin Colo]
+Get relic to right
+Buy King's Station and set DGate
+Bench and -Fluke +Eater
+Go up through Love Tower
+Collect soul on the way up
+
+[Colo1]
+Yuh
+
+[Colo2]
+Yuh
+
+[Colo3]
+Yuh
+DGate out
+
+[Grey Mourner]
+-Eater -Twister +Fluke +Dashmaster
+Stag 1D
+Grab DShield
+Dream Tree if needed
+Grey Mourner for everything
+Grub 40 in Crypts
+Start Flower Quest
+
+[Flower]
+Buy just the charms
+Mask Shard in Goam Room
+Grub 41 in the acid room
+Grub 42 in Archive room
+
+[White Fragment 1]
+Grub 43 in the mantis room
+Kill Traitor Lord
+
+[Iselda + GFE]
+S&Q
+Talk to GM and walk out
+Get mask shard and S&Q
+DGate out as you load in
+Ring bell and bench
+Charms? (DW-DM)
+Stag 3 Up
+Iselda buy Compass
+Grub turn in
+
+[Pure Nail]
+S&Q
+Ring Bell
+Equip Fragile Greed if under 8700
+Need 8700 geo?
+Sell all relics
+Buy Pure Nail
+
+[Lifeblood]
+S&Q
++Fragile Heart -DM +LBHeart +Jonis
 Stag 2 Down
+Bench here
+Get 3000 Fountain VF
+Go down for Lifeblood Core Set DGate next to Void Heart opening
 
-## [White Palace]
-boomer strats galore
+[Palace Entry]
+Go down and grab Abyss Shriek
+S&Q
+DWielder-Fluke-QuickSlash-Shaman
 
-## [Lifeblood Core]
-go left to Basin Bench
-Sit and leave
-Fountain VF, S&Q
--All Charms
-+Lifeblood Charms/Dwielder
-start door then go open birthplace
-jump into spikes
+[Kingsoul]
+WP Stuff
 
-## [Void Heart]
-go down to Abyss Shriek
-then do Birthplace climb
+[Void Heart]
+CDash right to bench
+-QuickSlash +Kingsoul
+DGate down to Abyss
 
-## [Last Shopping]
-Dgate out
-call bell and bench
--All Charms except Dwielder
-+Shaman +Fluke +Twister
-Stag 3 Down
-BUY Compass
-Final Sly Shopping
+[Enter NKG]
+S&Q
++Twister
+Stag 1 Down
+Get Nail Master's Glory
+Reenter and buy everything but Egg and last VF
+Buy VF last
 
-## [NKG]
-fight
+[NKG]
+Kill
 
-## [THK]
-fight
+[THK]
+Kill
 
-## [Radiance]
-fight
+[Radiance]
+Kill
